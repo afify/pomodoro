@@ -82,7 +82,7 @@ struct MessageView: View {
                 Text(session.isFocus ? "Ready to focus?" : "\(session.status) time")
                     .font(.system(size: 17, weight: .semibold))
                     .foregroundStyle(.white)
-                Text("\(session.quote.emoji) \(session.quote.text)")
+                Text(session.quote.text)
                     .font(.system(size: 15, design: .serif)).italic()
                     .foregroundStyle(.white)
                     .fixedSize(horizontal: false, vertical: true)

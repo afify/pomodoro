@@ -23,7 +23,7 @@ final class Settings: ObservableObject {
     init() {
         defaults.register(defaults: ["notify": true])
         notify = defaults.bool(forKey: "notify")
-        look = defaults.string(forKey: "look").flatMap(Look.init) ?? .glass
+        look = defaults.string(forKey: "look").flatMap(Look.init) ?? .dark
         chime = defaults.string(forKey: "chime") ?? Chime.standard
         plan = Plan()
         guard let data = defaults.data(forKey: "plan") else { return }

@@ -18,7 +18,6 @@ struct QuoteCard: View {
 
     private func words(_ size: Double) -> some View {
         VStack(spacing: 6) {
-            Text(quote.emoji).font(.system(size: 26)).accessibilityHidden(true)
             Text(quote.text)
                 .font(.system(size: size, weight: .medium, design: .serif)).italic()
                 .foregroundStyle(.white)

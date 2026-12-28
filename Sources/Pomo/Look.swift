@@ -2,7 +2,7 @@ import SwiftUI
 
 /// The themes for the popover and the message.
 enum Look: String, CaseIterable, Identifiable {
-    case glass, color, aurora, glow, dark
+    case dark, glass, color, aurora, glow // in the order Settings shows them
 
     var id: Self { self }
     var title: String { rawValue.capitalized }

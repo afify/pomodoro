@@ -29,7 +29,7 @@ struct RingView: View {
             .padding(8)
 
             QuoteCard(quote: session.quote, tint: session.tint, look: settings.look)
-                .frame(width: 244, height: 140) // fixed, so the popover never changes size
+                .frame(width: 244, height: 112) // fixed, so the popover never changes size
 
             HStack(spacing: 18) {
                 round("arrow.counterclockwise", "Reset", session.reset)
